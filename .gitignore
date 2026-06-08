@@ -1,0 +1,7 @@
+*.vcd
+*.out
+*.log
+*.tmp
+**pycache**/
+.vscode/
+.idea/
